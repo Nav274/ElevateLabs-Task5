@@ -81,7 +81,8 @@ public class AccountManagement {
 						System.out.println("----------------");
 			}
 			
-		}while(choice!=5);
+		}while(choice!=6);
 	}
 
 }
+
